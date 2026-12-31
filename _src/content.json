@@ -1,0 +1,207 @@
+{
+  "updated": "2026-12-31",
+  "home": {
+    "title": "Saad Khalid — Senior AI Software Engineer",
+    "description": "Saad Khalid is a Senior AI Software Engineer in Paris, previously on Intercom's Fin AI agent. LLM agents, MCP tooling, evals, knowledge graphs and full-stack product work."
+  },
+  "tracks": {
+    "engineering": {
+      "name": "Engineering",
+      "title": "Saad Khalid — AI & Full-Stack Engineering",
+      "description": "Saad Khalid's software engineering work: Intercom's Fin AI agent, full-stack products and legacy migrations across seven companies.",
+      "headline": ["Senior AI Software Engineer.", "Products, end to end."],
+      "summary": "I build AI features and the full-stack products around them. Most recently that was Fin, Intercom's AI agent. Over seven years I've worked on everything from healthcare to banking, and brought plenty of old code up to date.",
+      "card": "AI features, full-stack products and legacy migrations.",
+      "at": "Intercom (Fin), Inbox Health and five more"
+    },
+    "ai-training": {
+      "name": "AI Training",
+      "title": "Saad Khalid — AI Model Evaluation & Training Data",
+      "description": "Saad Khalid's work on training and evaluating AI models: frontier model evaluation with Mercor, evals at Intercom and research data at SnT Luxembourg.",
+      "headline": ["AI model evaluation", "and training data."],
+      "summary": "I help AI models get better at real technical work. I check their answers and reasoning, validate the data they learn from, and record software tasks that teach agents to use a computer.",
+      "card": "Evaluating frontier models and preparing the data they learn from.",
+      "at": "Mercor, Intercom, SnT Luxembourg"
+    },
+    "research": {
+      "name": "Research",
+      "title": "Saad Khalid — AI Research, Knowledge Graphs",
+      "description": "Saad Khalid's AI research at SnT Luxembourg: knowledge graphs, relation extraction and private, offline question answering.",
+      "headline": ["AI Researcher.", "Knowledge graphs."],
+      "summary": "At SnT, Luxembourg's Interdisciplinary Centre for Security, Reliability and Trust, I work on turning text into knowledge graphs, and on AI assistants that keep confidential documents private.",
+      "card": "Knowledge graphs, relation extraction and private AI assistants.",
+      "at": "SnT Luxembourg, EPITA Paris"
+    }
+  },
+  "jobs": [
+    {
+      "role": "Software Engineering Expert", "company": "Mercor", "dates": "Oct 2026 — Present", "place": "Remote, part-time", "current": true,
+      "tracks": ["ai-training"],
+      "text": {"default": "Helping improve frontier AI models: checking technical answers and reasoning, validating training data, and recording real software engineering tasks that teach agents to use a computer."},
+      "tags": {"default": ["Model evaluation", "RLHF", "Training data", "Computer-use agents"]}
+    },
+    {
+      "role": "R&D Specialist", "company": "SnT Luxembourg", "dates": "Feb 2025 — Present", "place": "Remote", "current": true,
+      "tracks": ["research", "ai-training"],
+      "text": {
+        "default": "Research on relation extraction and knowledge graphs, plus a fully offline Q&A assistant for confidential engineering documents.",
+        "ai-training": "Data and evaluation work for relation extraction: turning raw web text into linked entities and relations that models can be trained and tested on."
+      },
+      "tags": {
+        "default": ["Knowledge graphs", "Apache Airflow", "ToMMeR", "Neo4j", "Ollama", "ChromaDB"],
+        "ai-training": ["Relation extraction", "Dataset pipelines", "Common Crawl", "Wikidata"]
+      }
+    },
+    {
+      "role": "Senior Product Engineer", "company": "Intercom", "note": "(Fin)", "dates": "Mar 2025 — Oct 2026", "place": "Paris",
+      "tracks": ["engineering", "ai-training"],
+      "text": {
+        "default": "Built the Help Center integration for Fin, Intercom's AI support agent, end to end: model integration, web interface, bug fixing and performance.",
+        "ai-training": "Evaluated the quality of Fin's answers while building its Help Center integration, where a reply has to solve the customer's problem, not just sound right."
+      },
+      "tags": {
+        "default": ["Fin AI Agent", "TypeScript", "Node.js", "Python", "LLM tooling"],
+        "ai-training": ["LLM evals", "Answer quality", "Fin AI Agent"]
+      }
+    },
+    {
+      "role": "Senior Full Stack Engineer", "company": "Inbox Health", "dates": "Mar 2022 — Jan 2025", "place": "Connecticut",
+      "tracks": ["engineering"],
+      "text": {"default": "Series-B SaaS serving 50M users. Shipped MFA, led the Ember 1.13 → 2.0 upgrade, integrated LogRocket / Mixpanel / Canny for analytics and error tracking. Rotated as Support Engineer biweekly — production debugging across the platform."},
+      "tags": {"default": ["EmberJS", "Node.js", "Ruby on Rails", "PostgreSQL", "Mixpanel", "MFA"]}
+    },
+    {
+      "role": "Software Engineer", "company": "Cloudtek", "dates": "Nov 2021 — Mar 2022", "place": "US", "small": true,
+      "tracks": ["engineering"],
+      "text": {"default": "Contributed to AutoEurope (global car-rental platform). Migrated the E2E test suite from Protractor to Cypress; managed performance monitoring across multi-country deployments."},
+      "tags": {"default": ["Angular", "Cypress", "PostgreSQL", "AWS"]}
+    },
+    {
+      "role": "Software Engineer", "company": "MicroAgility Services", "dates": "Oct 2021 — Jan 2022", "place": "Canada", "small": true,
+      "tracks": ["engineering"],
+      "text": {"default": "Upgraded a GTA career platform from legacy PHP to a MEAN stack (MongoDB / Express / Angular / Node), supporting HR and job-seeker workflows."},
+      "tags": {"default": ["MEAN Stack", "Angular", "MongoDB"]}
+    },
+    {
+      "role": "MEAN Stack Developer", "company": "Vizz Web Solutions", "dates": "Mar 2021 — Oct 2021", "place": "Pakistan", "small": true,
+      "tracks": ["engineering"],
+      "text": {"default": "Led development of a Twitter-style social platform. Built a payment-management system integrating PayPal, Google Pay, Apple Pay, and crypto, with cryptographic protection for user data."},
+      "tags": {"default": ["Angular", "Node.js", "Multi-payment"]}
+    },
+    {
+      "role": "Full Stack Developer", "company": "O3Interfaces", "dates": "Dec 2019 — Aug 2020", "place": "Pakistan", "small": true,
+      "tracks": ["engineering"],
+      "text": {"default": "Led the UBL Digital website (major Pakistani bank) with Angular + a headless CMS. Built a content scraper that automated updates across 400+ pages; designed an admin panel for non-developer real-time page-building."},
+      "tags": {"default": ["Angular", "Headless CMS", "Python · Node.js"]}
+    },
+    {
+      "role": "Full Stack Developer", "company": "Cognative Health International", "dates": "Jul 2019 — Dec 2019", "place": "Pakistan", "small": true,
+      "tracks": ["engineering"],
+      "text": {"default": "Cloud-based remote-healthcare platform. Built real-time patient monitoring and mobile/web notifications on Angular + Python."},
+      "tags": {"default": ["Angular", "Python", "Real-time"]}
+    }
+  ],
+  "projects": [
+    {
+      "name": "Common Crawl to knowledge graph", "org": "SnT Luxembourg", "featured": true, "ask": "Knowledge%20graph%20project",
+      "tracks": ["research", "ai-training"],
+      "text": {
+        "default": "An Airflow pipeline that turns web pages into a knowledge graph. An LLM extracts relations, ToMMeR finds the entities, and each one is linked to Wikidata, ready to load into Neo4j. Everything runs in containers, with entity recognition as its own FastAPI service.",
+        "ai-training": "A pipeline that turns raw web pages into structured data. It fetches and cleans the text, an LLM extracts relations, ToMMeR finds the entities, and each entity is linked to Wikidata so the results can be checked against a known source."
+      },
+      "steps": ["CDX index → WARC fetch → text", "→ LLM triplets + ToMMeR NER", "→ Wikidata QIDs → Neo4j"],
+      "tags": {"default": ["Apache Airflow", "Common Crawl", "ToMMeR", "Wikidata", "Neo4j", "Docker", "Python"]}
+    },
+    {
+      "name": "Offline Q&A for engineering documents", "org": "SnT Luxembourg · with CEBI", "featured": true, "ask": "Offline%20Q%26A%20project",
+      "tracks": ["research", "engineering"],
+      "text": {
+        "default": "A Q&A assistant for confidential engineering documents that runs entirely on the host, with no cloud calls. It works in Italian, French and English, and sends each question to full-text search (SQLite FTS5) or semantic search (ChromaDB) before Mistral-Nemo answers.",
+        "engineering": "A Q&A app for confidential engineering documents, with a Streamlit chat interface and a router that picks the right search for each question. It works in Italian, French and English, and everything runs on the host, so nothing is sent to the cloud."
+      },
+      "steps": ["Engineering docs → SQLite/FTS + ChromaDB", "→ query router → Mistral-Nemo (Ollama)", "→ answer (fully local)"],
+      "tags": {"default": ["Local-first", "Ollama", "Mistral-Nemo", "ChromaDB", "SQLite + FTS5", "Streamlit", "Hybrid retrieval"]}
+    },
+    {
+      "name": "Cross-Domain Recommender", "url": "https://github.com/saadkhalid-git/cross-domain-recommender-movies-and-games",
+      "tracks": ["research"],
+      "text": {"default": "Suggests games from the movies you like, using a graph neural network. Cut cold-start problems by 56%."},
+      "tags": {"default": ["GNN", "FastAPI", "Streamlit"]}
+    },
+    {
+      "name": "Agentic KG Workshop", "url": "https://github.com/saadkhalid-git/agentic-kg-workshop",
+      "tracks": ["research"],
+      "text": {"default": "Multi-agent KG construction with Neo4j + OpenAI. Built alongside the DeepLearning.AI course."},
+      "tags": {"default": ["Neo4j", "OpenAI", "Python"]}
+    },
+    {
+      "name": "Global Price Index", "url": "https://github.com/saadkhalid-git/flowdesk-challenge",
+      "tracks": ["engineering"],
+      "text": {"default": "Node service computing a BTC/USDT index by aggregating Binance, Kraken, and Huobi via REST + WebSocket."},
+      "tags": {"default": ["TypeScript", "WebSocket"]}
+    },
+    {
+      "name": "Crypto AI Agent", "url": "https://github.com/saadkhalid-git/crypto_ai_agent",
+      "tracks": ["engineering"],
+      "text": {"default": "Virtual crypto influencer that mimics a public figure's voice using live market data."},
+      "tags": {"default": ["Python", "LLM", "NLP"]}
+    },
+    {
+      "name": "Atelier Dexcbo",
+      "tracks": ["engineering"],
+      "text": {"default": "Online shop for a phone repair business. Customers pick a brand and model to get a tailored repair quote."},
+      "tags": {"default": ["E-commerce", "Client work"]}
+    },
+    {
+      "name": "House-Price Pipeline", "url": "https://github.com/saadkhalid-git/house_price_prediction_pipeline",
+      "tracks": [],
+      "text": {"default": "End-to-end Python package — preprocessing, training, and inference modules."},
+      "tags": {"default": ["Python", "ML"]}
+    },
+    {
+      "name": "Customer Churn Pipeline", "url": "https://github.com/saadkhalid-git/customer-churn-prediction-pipeline",
+      "tracks": [],
+      "text": {"default": "Production-shape ML pipeline for churn prediction with feature engineering and reporting."},
+      "tags": {"default": ["ML", "Feature Eng."]}
+    },
+    {
+      "name": "Heart Disease Prediction", "url": "https://github.com/saadkhalid-git/heart-disease-pridiction-pipeline",
+      "tracks": [],
+      "text": {"default": "Health prediction pipeline managed with Pipenv/Conda — Python 3.9 + PostgreSQL."},
+      "tags": {"default": ["Python", "Healthcare"]}
+    }
+  ],
+  "skills": {
+    "engineering": {
+      "Core": ["TypeScript", "Node.js", "React", "Angular", "Python", "LLM Agents", "MCP Tooling", "Legacy Migrations"],
+      "Also use": ["EmberJS", "Ruby on Rails", "FastAPI", "Flask", "Streamlit", "PostgreSQL", "MongoDB", "SQLAlchemy", "Docker", "AWS", "Kubernetes", "Grafana", "LogRocket", "Mixpanel", "MFA / Auth", "Cypress", "Headless CMS", "Payment integrations"],
+      "AI tools I use daily": ["Claude Code", "Cursor", "GitHub Copilot", "ChatGPT", "JetBrains AI", "Codeium"]
+    },
+    "ai-training": {
+      "Core": ["LLM Evals", "Model Evaluation", "RLHF", "Training Data Validation", "Reasoning Review", "Computer-Use Agents"],
+      "Also use": ["Python", "TypeScript", "LangSmith", "Great Expectations", "Pandas", "Apache Airflow"],
+      "Models worked with": ["GPT-5", "GPT-5-mini", "gpt-4o-mini", "Claude Sonnet 4", "Claude Opus 4", "Mistral-Nemo", "Mistral Small-3.2", "Llama-3.2-1B", "Llama-3.2-3B", "Qwen-2-4B", "Gemma-3-4B"]
+    },
+    "research": {
+      "Core": ["Knowledge Graphs", "GraphRAG", "RAG", "Relation Extraction", "Named Entity Recognition", "Neo4j", "Python"],
+      "Also use": ["LangChain", "Apache Airflow", "Wikidata", "ToMMeR", "ChromaDB", "Ollama", "MLflow", "FastAPI", "Docker"],
+      "Models worked with": ["Mistral-Nemo", "Mistral Small-3.2", "Llama-3.2-1B", "Llama-3.2-3B", "Qwen-2-4B", "Gemma-3-4B", "text-embedding-3-small", "nomic-embed-text"]
+    }
+  },
+  "education": [
+    {"level": "Master's", "dates": "2024 — 2025", "school": "EPITA, Paris", "detail": "École d'Ingénieurs en Informatique", "subject": "Artificial Intelligence Systems", "tracks": ["research"]},
+    {"level": "Master's", "dates": "2018 — 2020", "school": "Bahria University", "detail": "Pakistan", "subject": "Master's Degree", "tracks": []},
+    {"level": "Bachelor's", "dates": "2014 — 2018", "school": "University of Gujrat", "detail": "Pakistan", "subject": "Computer Science", "tracks": []}
+  ],
+  "certificates": [
+    {"topic": "Agentic KG", "name": "Agentic Knowledge Graph Construction", "by": "DeepLearning.AI · 2025", "tracks": ["research"]},
+    {"topic": "RAG", "name": "Retrieval Augmented Generation with LangChain", "by": "DataCamp · 2025", "tracks": ["research"]},
+    {"topic": "GraphRAG", "name": "GraphRAG Essential Training", "by": "LinkedIn Learning · 2026", "tracks": ["research"]},
+    {"topic": "Data", "name": "Learning Apache Airflow", "by": "LinkedIn Learning · 2026", "tracks": ["research"]}
+  ],
+  "faq": [
+    ["What does Saad Khalid do?", "Saad is a Senior AI Software Engineer in Paris. He is an R&D Specialist at SnT Luxembourg, working on knowledge graphs, and evaluates frontier AI models part-time with Mercor. He was previously a Senior Product Engineer on Fin, Intercom's AI agent."],
+    ["Where is Saad based?", "In the Greater Paris area, France. His current roles are remote."],
+    ["How do I get in touch?", "Connect on LinkedIn at linkedin.com/in/saadkhalidgill, or email tosaadkhalid@gmail.com."]
+  ]
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="{{description}}" />
+  <meta name="author" content="Saad Khalid" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="google-site-verification" content="G7jMYwdcWpXfAMCKTVv5j4cmsx82K9bP7b6G0B4E1mw" />
+  <meta name="msvalidate.01" content="A7F869EF987EC93CF3A8F85EDE1CB271" />
+  <meta name="theme-color" content="#0B1020" />
+  <meta property="og:title" content="{{title}}" />
+  <meta property="og:description" content="{{description}}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://saadkhalid-git.github.io/me.jpg" />
+  <meta property="og:image:alt" content="Portrait of Saad Khalid" />
+  <meta property="og:image:width" content="701" />
+  <meta property="og:image:height" content="1000" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="{{title}}" />
+  <meta name="twitter:description" content="{{description}}" />
+  <meta name="twitter:image" content="https://saadkhalid-git.github.io/me.jpg" />
+  <meta property="og:url" content="{{url}}" />
+  <link rel="canonical" href="{{url}}" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230B1020'/><text x='32' y='42' text-anchor='middle' font-family='Space Grotesk,Inter,sans-serif' font-size='32' font-weight='600' fill='%23C9A876'>SK</text></svg>" />
+  <title>{{title}}</title>
+
+  <script type="application/ld+json">
+{{schema}}
+  </script>
+
+  <script>
+    document.documentElement.classList.add('js');
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var sys = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && sys)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/site.css" />
+  <link rel="stylesheet" href="/tailwind.css" />
+
+  <!-- Cloudflare Web Analytics — cookieless, no consent banner needed -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7d9a09e9d3d9456791ec47dbc1452934"}'></script>
+</head>
+
+<body class="relative">
+
+  <!-- Static dotted grid frame -->
+  <div class="pointer-events-none fixed inset-0 z-[1]">
+    <div class="absolute inset-0 grid-bg opacity-60"></div>
+  </div>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="fixed top-0 inset-x-0 z-50">
+    <div class="mx-auto max-w-7xl px-6 lg:px-10">
+      <nav class="mt-4 flex items-center justify-between rounded-2xl glass-strong px-4 py-3">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <span class="relative inline-flex h-9 w-9 items-center justify-center rounded-lg" style="background: linear-gradient(135deg, var(--ink), var(--accent-deep));">
+            <span class="font-display font-semibold text-[13px]" style="color: var(--bg);">SK</span>
+          </span>
+          <span class="font-display font-semibold tracking-tight text-[15px]">Saad Khalid</span>
+        </a>
+        <ul class="hidden lg:flex items-center gap-7 text-sm">
+{{nav}}        </ul>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          </button>
+          <a href="https://www.linkedin.com/in/saadkhalidgill/" target="_blank" rel="noopener" class="hidden lg:inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold" style="background: var(--ink); color: var(--bg);">
+            LinkedIn
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <button id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu" class="lg:hidden theme-toggle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="lg:hidden hidden mt-2 rounded-2xl glass-strong p-4">
+        <ul class="grid gap-3 text-sm">
+{{nav_mobile}}        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10">
+{{content}}
+    <!-- ===================== CONNECT ===================== -->
+    <section id="connect" class="relative py-24">
+      <span id="contact"></span><!-- keeps old #contact links working -->
+      <div class="mx-auto max-w-5xl px-6 lg:px-10">
+        <div class="reveal relative overflow-hidden rounded-3xl glass-strong p-7 sm:p-14">
+          <div class="absolute -top-24 -right-24 h-72 w-72 rounded-full" style="background: var(--glow-1); filter: blur(60px);"></div>
+          <div class="relative">
+            <div class="eyebrow mb-5">Connect</div>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.1]">
+              Let's <span class="accent-text">talk shop</span>.
+            </h2>
+            <p class="mt-5 text-lg max-w-2xl" style="color: var(--muted);">
+              Building agents, wrestling with evals, or untangling an old codebase? LinkedIn is the easiest place to reach me.
+            </p>
+
+            <div class="mt-10 glass rounded-2xl p-6 flex flex-col md:flex-row md:items-center gap-6">
+              <img src="/me.jpg" alt="" width="80" height="80" loading="lazy" class="h-20 w-20 shrink-0 rounded-full object-cover object-top" />
+              <div class="flex-1">
+                <div class="font-display text-xl font-semibold">Saad Khalid</div>
+                <div class="mt-1" style="color: var(--ink-soft);">Senior AI Software Engineer · ex-Intercom (Fin)</div>
+                <div class="mt-1 text-sm" style="color: var(--muted);">LLM agents, MCP tooling and evals · Full-stack · Legacy migrations</div>
+                <div class="mt-1 text-sm" style="color: var(--muted);">Greater Paris</div>
+              </div>
+              <a href="https://www.linkedin.com/in/saadkhalidgill/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-xl px-5 py-4 text-base font-semibold whitespace-nowrap" style="background: var(--ink); color: var(--bg);">
+                Connect on LinkedIn
+                <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+
+            <div class="mt-4 grid sm:grid-cols-2 gap-4">
+              <div class="glass rounded-2xl p-4 min-w-0 flex items-center justify-between gap-3">
+                <a href="mailto:tosaadkhalid@gmail.com" class="min-w-0">
+                  <div class="text-sm" style="color: var(--muted);">Email</div>
+                  <div class="mt-0.5 text-sm" style="overflow-wrap: anywhere;">tosaadkhalid<wbr>@gmail.com</div>
+                </a>
+                <button id="copyEmail" type="button" data-email="tosaadkhalid@gmail.com" class="shrink-0 rounded-lg px-3 py-2 text-sm font-semibold" style="border: 1px solid var(--border-strong);"><span aria-live="polite">Copy</span></button>
+              </div>
+              <a href="https://github.com/saadkhalid-git" target="_blank" rel="noopener" class="glass rounded-2xl p-4 min-w-0 flex items-center justify-between gap-3">
+                <div>
+                  <div class="text-sm" style="color: var(--muted);">GitHub</div>
+                  <div class="mt-0.5 text-sm">saadkhalid-git</div>
+                </div>
+                <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="relative py-10" style="border-top: 1px solid var(--border);">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10 text-center text-sm" style="color: var(--muted);">
+        © <span id="year"></span> Saad Khalid · Paris
+      </div>
+    </footer>
+  </main>
+
+  <script src="/site.js"></script>
+</body>
+</html>

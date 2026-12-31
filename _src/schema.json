@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://saadkhalid-git.github.io/#person",
+      "name": "Saad Khalid",
+      "url": "https://saadkhalid-git.github.io/",
+      "jobTitle": "Senior AI Software Engineer",
+      "worksFor": [
+        {
+          "@type": "Organization",
+          "name": "SnT, Interdisciplinary Centre for Security, Reliability and Trust"
+        },
+        {
+          "@type": "Organization",
+          "name": "Mercor"
+        }
+      ],
+      "image": "https://saadkhalid-git.github.io/me.jpg",
+      "email": "mailto:tosaadkhalid@gmail.com",
+      "description": "Saad Khalid is a Senior AI Software Engineer in Paris, previously on Intercom's Fin AI agent. LLM agents, MCP tooling, evals, knowledge graphs and full-stack product work.",
+      "sameAs": [
+        "https://www.linkedin.com/in/saadkhalidgill/",
+        "https://github.com/saadkhalid-git"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "EPITA — École d'Ingénieurs en Informatique",
+          "url": "https://www.epita.fr/"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Bahria University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Gujrat"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "GraphRAG Essential Training",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "LinkedIn Learning"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Retrieval Augmented Generation (RAG) with LangChain",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "DataCamp"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Agentic Knowledge Graph Construction",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "DeepLearning.AI"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Learning Apache Airflow",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "LinkedIn Learning"
+          }
+        }
+      ],
+      "award": "Star Performer of the Year — Stella Technology (2023)",
+      "knowsAbout": [
+        "LLM Agents",
+        "MCP Tooling",
+        "Legacy Code Migration",
+        "GraphRAG",
+        "Retrieval-Augmented Generation",
+        "LangChain",
+        "LangSmith",
+        "Knowledge Graphs",
+        "Neo4j",
+        "Wikidata",
+        "ToMMeR",
+        "Common Crawl",
+        "Named Entity Recognition",
+        "LLM Evaluation",
+        "Agentic AI",
+        "ChromaDB",
+        "Apache Airflow",
+        "ETL",
+        "MLflow",
+        "Ollama",
+        "Mistral-Nemo",
+        "Llama 3.2",
+        "GPT-5",
+        "Claude",
+        "Full Stack Engineering",
+        "TypeScript",
+        "Python",
+        "Angular",
+        "React",
+        "Node.js",
+        "Ruby on Rails",
+        "FastAPI",
+        "Streamlit",
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "FR",
+        "addressRegion": "Île-de-France"
+      },
+      "nationality": "Pakistani",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Paris, France"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://saadkhalid-git.github.io/#website",
+      "url": "https://saadkhalid-git.github.io/",
+      "name": "Saad Khalid — Senior AI Software Engineer",
+      "description": "Saad Khalid is a Senior AI Software Engineer in Paris, previously on Intercom's Fin AI agent. LLM agents, MCP tooling, evals, knowledge graphs and full-stack product work.",
+      "publisher": {
+        "@id": "https://saadkhalid-git.github.io/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://saadkhalid-git.github.io/#profile",
+      "url": "https://saadkhalid-git.github.io/",
+      "name": "Saad Khalid — Portfolio",
+      "isPartOf": {
+        "@id": "https://saadkhalid-git.github.io/#website"
+      },
+      "about": {
+        "@id": "https://saadkhalid-git.github.io/#person"
+      },
+      "mainEntity": {
+        "@id": "https://saadkhalid-git.github.io/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://saadkhalid-git.github.io/me.jpg",
+        "caption": "Portrait of Saad Khalid"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://saadkhalid-git.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Saad Khalid do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saad is a Senior AI Software Engineer in Paris. He is an R&D Specialist at SnT Luxembourg, working on knowledge graphs, and evaluates frontier AI models part-time with Mercor. He was previously a Senior Product Engineer on Fin, Intercom's AI agent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Saad based?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the Greater Paris area, France. His current roles are remote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get in touch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Connect on LinkedIn at linkedin.com/in/saadkhalidgill, or email tosaadkhalid@gmail.com."
+          }
+        }
+      ]
+    }
+  ]
+}
